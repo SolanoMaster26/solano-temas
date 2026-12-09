@@ -1,1 +1,13 @@
-
+```json
+[
+{
+"id": "neon-rosa",
+"name": "Neón Rosa",
+"author": "Solano",
+"description": "Rosa sobre negro",
+"preview": "previews/neon-rosa.webp",
+"zip": "zips/neon-rosa.zip",
+"dark": true
+}
+]
+```
