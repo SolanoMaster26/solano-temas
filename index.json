@@ -7,5 +7,14 @@
     "preview": "previews/vivarium_zine.jpg",
     "zip": "zips/vivarium_zine.zip",
     "dark": true
+  },
+  {
+    "id": "nailong",
+    "name": "Nailong",
+    "author": "SolanoMasterDev",
+    "description": "Amarillo soleado con abejas",
+    "preview": "previews/nailong.jpg",
+    "zip": "zips/nailong.zip",
+    "dark": false
   }
 ]
