@@ -1,13 +1,11 @@
-```json
 [
-{
-"id": "neon-rosa",
-"name": "Neón Rosa",
-"author": "Solano",
-"description": "Rosa sobre negro",
-"preview": "previews/neon-rosa.webp",
-"zip": "zips/neon-rosa.zip",
-"dark": true
-}
+  {
+    "id": "vivarium_zine",
+    "name": "Vivarium Zine",
+    "author": "SolanoMasterDev",
+    "description": "Azul oscuro con detalles cian",
+    "preview": "previews/vivarium_zine.jpg",
+    "zip": "zips/vivarium_zine.zip",
+    "dark": true
+  }
 ]
-```
