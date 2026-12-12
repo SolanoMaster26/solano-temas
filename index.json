@@ -18,12 +18,84 @@
     "dark": false
   },
   {
+    "id": "doom",
+    "name": "DOOM 1993",
+    "author": "SolanoMasterDev",
+    "description": "Rojo sangre y negro, estilo shooter retro",
+    "preview": "previews/doom.jpg",
+    "zip": "zips/doom.zip",
+    "dark": true
+  },
+  {
+    "id": "ki_ni_natteru",
+    "name": "Ki Ni Natteru",
+    "author": "SolanoMasterDev",
+    "description": "Crema con verde lima y bordes negros",
+    "preview": "previews/ki_ni_natteru.jpg",
+    "zip": "zips/ki_ni_natteru.zip",
+    "dark": false
+  },
+  {
+    "id": "neon_nocturna",
+    "name": "Neón Nocturna",
+    "author": "SolanoMasterDev",
+    "description": "Ciudad cyberpunk en cian y rosa neón",
+    "preview": "previews/neon_nocturna.jpg",
+    "zip": "zips/neon_nocturna.zip",
+    "dark": true
+  },
+  {
+    "id": "windows7",
+    "name": "Windows 7 Aero",
+    "author": "SolanoMasterDev",
+    "description": "Azul Aero translúcido, nostalgia Windows 7",
+    "preview": "previews/windows7.jpg",
+    "zip": "zips/windows7.zip",
+    "dark": false
+  },
+  {
+    "id": "terminal_vintage",
+    "name": "Terminal Vintage",
+    "author": "SolanoMasterDev",
+    "description": "Terminal retro en blanco y negro",
+    "preview": "previews/terminal_vintage.jpg",
+    "zip": "zips/terminal_vintage.zip",
+    "dark": true
+  },
+  {
     "id": "bts_bt21",
     "name": "BTS BT21",
     "author": "SolanoMasterDev",
-    "description": "Chinos Gays",
+    "description": "Morado suave con BTS y brillos BT21",
     "preview": "previews/bts.jpg",
     "zip": "zips/bts.zip",
+    "dark": true
+  },
+  {
+    "id": "dudu_bubu",
+    "name": "Dudu y Bubu",
+    "author": "SolanoMasterDev",
+    "description": "Marrón cálido con osos Dudu y Bubu",
+    "preview": "previews/dudu_bubu.jpg",
+    "zip": "zips/dudu_bubu.zip",
+    "dark": true
+  },
+  {
+    "id": "kanso",
+    "name": "Kanso",
+    "author": "SolanoMasterDev",
+    "description": "Gris oscuro minimalista con verde salvia",
+    "preview": "previews/kanso.jpg",
+    "zip": "zips/kanso.zip",
+    "dark": true
+  },
+  {
+    "id": "rezchy_evolution",
+    "name": "RezChy Evolution",
+    "author": "SolanoMasterDev",
+    "description": "Violeta nocturno con acentos naranja",
+    "preview": "previews/rezchy_evolution.jpg",
+    "zip": "zips/rezchy_evolution.zip",
     "dark": true
   }
 ]
