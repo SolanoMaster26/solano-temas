@@ -7,7 +7,7 @@
     "preview": "previews/ado.jpg",
     "zip": "zips/Ado.zip",
     "dark": true
-  },
+  }
   {
     "id": "nailong",
     "name": "Nailong",
@@ -16,5 +16,14 @@
     "preview": "previews/nailong.jpg",
     "zip": "zips/nailong.zip",
     "dark": false
+  }
+    {
+    "id": "bts_bt21",
+    "name": "BTS BT21",
+    "author": "SolanoMasterDev",
+    "description": "Chinos Gays",
+    "preview": "previews/bts.jpg",
+    "zip": "zips/bts.zip",
+    "dark": true
   }
 ]
