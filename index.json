@@ -97,5 +97,23 @@
     "preview": "previews/rezchy_evolution.jpg",
     "zip": "zips/rezchy_evolution.zip",
     "dark": true
+  },
+  {
+    "id": "NavidadCristal",
+    "name": "Navidad de Cristal",
+    "author": "SolanoMasterDev",
+    "description": "Verde navideño con dorado, árbol y nieve animada",
+    "preview": "previews/navidad_cristal.jpg",
+    "zip": "zips/navidad_cristal.zip",
+    "dark": true
+  },
+  {
+    "id": "DJSolGlaseado",
+    "name": "DJ Sol · Glaseado",
+    "author": "SolanoMasterDev",
+    "description": "Violeta de cabina con DJ Sol, polaroid y vinilo",
+    "preview": "previews/dj_sol_glaseado.jpg",
+    "zip": "zips/dj_sol_glaseado.zip",
+    "dark": true
   }
 ]
